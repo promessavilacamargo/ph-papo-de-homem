@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Encontro do PH · Promessa Vila Camargo</title>
+<meta name="description" content="Inscrição para o Encontro do PH: Culto de Gratidão do Ministério de Homens, sábado 05/12 às 19h, na Promessa Vila Camargo. Inscrição R$ 25.">
+<meta property="og:title" content="Encontro do PH · Culto de Gratidão · Inscrição">
+<meta property="og:description" content="Sábado, 05/12, às 19h. Inscrição R$ 25. Inscrições até 03/12.">
+<meta property="og:image" content="https://promessavilacamargo.github.io/encontro-ph/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#f5f3ee; --surface:#ffffff; --ink:#14213d; --muted:#5f6b85; --line:#e4dccb;
+    --accent:#e0a02c; --accent-deep:#9a6a12; --navy-1:#1e3a5c; --navy-2:#122238;
+    --shadow:0 20px 40px -24px rgba(20,33,61,0.35); --ok:#1f8a4c;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){ --bg:#0e1629; --surface:#16213b; --ink:#f1ede4; --muted:#a9b3c9; --line:#2c3b5e;
+      --accent:#e8b04a; --accent-deep:#e8b04a; --shadow:0 20px 40px -20px rgba(0,0,0,0.55); --ok:#43c27a; }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:"Montserrat",system-ui,sans-serif;padding:24px 16px 40px;font-size:17px}
+  .page{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+
+  .header{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);color:#f1ede4;text-align:center;
+    background:radial-gradient(ellipse at 50% 20%,#1e3a5c 0%,#122238 65%,#0b1626 100%);padding:22px 22px 26px}
+  .logo{display:inline-block;background:rgba(18,34,56,.85);border:1px solid rgba(224,160,44,.55);border-radius:999px;padding:8px 20px}
+  .logo img{height:38px;display:block}
+  .crest{width:190px;height:190px;border-radius:50%;margin:20px auto 0;background:url(ph.jpg) center/112% no-repeat #000;
+    border:4px solid #e0a02c;box-shadow:0 0 0 9px rgba(224,160,44,.16),0 18px 40px rgba(0,0,0,.45)}
+  .eyebrow{font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;color:#f0bc55;font-weight:700;margin-top:22px}
+  h1{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:clamp(2.1rem,9.5vw,2.9rem);margin:6px 0 4px;line-height:1.05;color:#fff}
+  h1 i{color:#e8b04a;font-weight:700}
+  .tag{font-size:.95rem;color:#cbd6e4;margin-bottom:16px}
+  .when{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .pill{border:1.5px solid #e0a02c;border-radius:14px;padding:8px 14px;font-weight:700;font-size:1rem}
+  .pill.hl{background:#e0a02c;color:#122238}
+  .where{margin-top:14px;font-size:.9rem;color:#cbd6e4;line-height:1.5}
+  .deadline{margin-top:12px;font-size:.85rem;color:#f0bc55;font-weight:600}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}
+  .card h2{font-family:"Playfair Display",Georgia,serif;font-size:1.5rem;margin:0 0 6px}
+  .card .lead{color:var(--muted);font-size:.93rem;margin:0 0 18px;line-height:1.55}
+  .field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+  label,.qlabel{font-weight:600;font-size:.98rem}
+  input[type=text],input[type=tel]{font-family:inherit;font-size:1.1rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;width:100%}
+  input:focus{outline:2px solid var(--accent);outline-offset:1px}
+  .opts{display:flex;gap:10px;flex-wrap:wrap}
+  .opt{flex:1 1 140px;position:relative}
+  .opt input{position:absolute;opacity:0;inset:0}
+  .opt span{display:block;text-align:center;border:1.5px solid var(--line);border-radius:12px;padding:13px 10px;font-weight:600;background:var(--bg);cursor:pointer}
+  .opt input:checked + span{border-color:var(--accent);background:rgba(224,160,44,.16)}
+  .opt input:focus-visible + span{outline:2px solid var(--accent);outline-offset:1px}
+  .hint{font-size:.82rem;color:var(--muted)}
+  .btn{display:block;width:100%;text-align:center;text-decoration:none;background:var(--accent);color:#111b33;font-family:inherit;font-weight:700;font-size:1.1rem;border:none;border-radius:999px;padding:16px 20px;cursor:pointer}
+  .btn:disabled{opacity:.6}
+  .btn.wa{background:#1fa855;color:#fff;margin-top:10px}
+  .err{color:#c0392b;font-size:.9rem;margin-top:10px;text-align:center}
+
+  .done{text-align:center}
+  .done .check{width:58px;height:58px;border-radius:50%;background:var(--ok);color:#fff;font-size:2rem;line-height:58px;margin:0 auto 8px}
+  .steps{text-align:left;margin:18px 0 6px;padding:0;list-style:none;counter-reset:s}
+  .steps li{counter-increment:s;position:relative;padding:0 0 16px 44px;line-height:1.5;color:var(--ink)}
+  .steps li:before{content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:#122238;color:#e8b04a;font-weight:800;text-align:center;line-height:30px;font-size:.95rem}
+  .pix{margin-top:10px;background:var(--bg);border:1.5px dashed var(--accent);border-radius:14px;padding:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .pix .k{flex:1 1 auto;min-width:0;font-weight:700;font-size:1.05rem;word-break:break-all}
+  .pix .l{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .copy{background:#122238;color:#e8b04a;border:none;border-radius:999px;padding:10px 16px;font-family:inherit;font-weight:700;font-size:.92rem;cursor:pointer}
+  .value{font-size:1.6rem;font-weight:800;color:var(--accent-deep)}
+  .link-btn{background:none;border:none;color:var(--accent-deep);font-family:inherit;font-weight:600;font-size:.98rem;text-decoration:underline;cursor:pointer;padding:10px}
+  .closed{text-align:center}
+  [hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="header">
+    <div class="logo"><img src="logo.png" alt="Promessa Vila Camargo"></div>
+    <div class="crest" role="img" aria-label="Brasão do Ministério de Homens: Guerreiros, Integridade, Fidelidade, Lealdade"></div>
+    <div class="eyebrow">Encontro do PH · Ministério de Homens</div>
+    <h1>Culto de <i>Gratidão</i></h1>
+    <div class="tag">Gratidão a Deus pelo ano de 2026</div>
+    <div class="when"><span class="pill">Sábado · 05/12</span><span class="pill hl">Às 19h</span><span class="pill">R$ 25</span></div>
+    <div class="where">Chegue às 18h30 pra um bate-papo.<br>📍 Promessa Vila Camargo · Av. Florianópolis, 829 – Cajuru</div>
+    <div class="deadline">Inscrições até 03/12</div>
+  </header>
+
+  <section class="card" id="formCard">
+    <h2>Faça sua inscrição</h2>
+    <p class="lead">Preencha seus dados. No final aparece a chave PIX e um botão pra mandar o comprovante direto pro Willian no WhatsApp. Vai levar um amigo? Ele faz a inscrição dele também.</p>
+    <form id="regForm" novalidate>
+      <div class="field">
+        <label for="nome">Nome completo</label>
+        <input type="text" id="nome" name="nome" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="whats">WhatsApp</label>
+        <input type="tel" id="whats" name="whats" autocomplete="tel" inputmode="tel" placeholder="(41) 99999-9999" required>
+      </div>
+      <div class="field">
+        <span class="qlabel" id="membroQ">Você é membro da Promessa Vila Camargo?</span>
+        <div class="opts" role="radiogroup" aria-labelledby="membroQ">
+          <label class="opt"><input type="radio" name="membro" value="Sim" required><span>Sim, sou membro</span></label>
+          <label class="opt"><input type="radio" name="membro" value="Não"><span>Não, sou convidado</span></label>
+        </div>
+      </div>
+      <div class="field" id="convWrap" hidden>
+        <label for="conv">Quem te convidou?</label>
+        <input type="text" id="conv" name="conv" placeholder="Nome de quem te convidou">
+        <span class="hint">Se veio por conta própria, pode deixar em branco.</span>
+      </div>
+      <button type="submit" class="btn" id="sendBtn">Fazer inscrição</button>
+      <div class="err" id="err" hidden></div>
+    </form>
+  </section>
+
+  <section class="card done" id="doneCard" hidden>
+    <div class="check">✓</div>
+    <h2 id="doneTitle">Inscrição registrada!</h2>
+    <p class="lead" style="margin:0">Falta só o pagamento pra garantir sua vaga:</p>
+    <ol class="steps">
+      <li>Pague <span class="value">R$ 25,00</span> por PIX para a igreja:
+        <div class="pix"><div class="k"><span class="l">Chave PIX (e-mail)</span><span id="pixKey">iapvc55@gmail.com</span></div>
+          <button type="button" class="copy" id="copyBtn">Copiar</button></div>
+      </li>
+      <li>Mande o comprovante pro <strong>Willian Freire</strong>, responsável pelas inscrições:
+        <a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener">Enviar comprovante no WhatsApp</a>
+      </li>
+    </ol>
+    <p class="lead" style="margin:4px 0 0">Esperamos você no <strong>sábado, 05/12, às 19h</strong>!</p>
+    <button type="button" class="link-btn" id="againBtn">Inscrever outra pessoa</button>
+  </section>
+
+  <section class="card closed" id="closedCard" hidden>
+    <h2>Inscrições encerradas</h2>
+    <p class="lead" style="margin:0">As inscrições para o Encontro do PH foram até 03/12. Dúvidas? Fale com o Willian Freire no WhatsApp.</p>
+    <a class="btn wa" id="waClosed" href="#" target="_blank" rel="noopener">Falar com o Willian</a>
+  </section>
+
+</div>
+<script>
+(function(){
+  // URL /exec do Apps Script da planilha "INSCRIÇÃO ENCONTRO DO PH" (colar depois de implantar)
+  var SHEET_ENDPOINT = 'COLAR_URL_EXEC_AQUI';
+  var WILLIAN = '5541996711250';                  // WhatsApp do Willian Freire (55 + DDD + número)
+  var PRAZO = new Date('2026-12-04T00:00:00-03:00'); // aceita até 03/12 23:59 (horário de Brasília)
+
+  var wa = function(msg){ return 'https://wa.me/' + WILLIAN + '?text=' + encodeURIComponent(msg); };
+  document.getElementById('waClosed').href = wa('Olá, Willian! Tenho uma dúvida sobre o Encontro do PH (05/12).');
+  if (new Date() >= PRAZO) {
+    document.getElementById('formCard').hidden = true;
+    document.getElementById('closedCard').hidden = false;
+    return;
+  }
+
+  var form = document.getElementById('regForm');
+  var btn = document.getElementById('sendBtn');
+  var err = document.getElementById('err');
+  var convWrap = document.getElementById('convWrap');
+
+  form.addEventListener('change', function(e){
+    if (e.target.name === 'membro') convWrap.hidden = e.target.value !== 'Não';
+  });
+
+  // mascara simples (41) 99999-9999
+  form.whats.addEventListener('input', function(){
+    var d = this.value.replace(/\D/g,'').slice(0,11), o = d;
+    if (d.length > 2) o = '(' + d.slice(0,2) + ') ' + d.slice(2);
+    if (d.length > 7) o = '(' + d.slice(0,2) + ') ' + d.slice(2, d.length-4) + '-' + d.slice(-4);
+    this.value = o;
+  });
+
+  function fail(msg, el){ err.textContent = msg; err.hidden = false; if (el) el.focus(); }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    err.hidden = true;
+    var membro = form.querySelector('input[name=membro]:checked');
+    var v = {
+      nome: form.nome.value.trim(),
+      whats: form.whats.value.trim(),
+      membro: membro ? membro.value : '',
+      conv: (membro && membro.value === 'Não') ? form.conv.value.trim() : ''
+    };
+    if (v.nome.split(/\s+/).length < 2) return fail('Escreva seu nome completo (nome e sobrenome).', form.nome);
+    if (v.whats.replace(/\D/g,'').length < 10) return fail('Confira o WhatsApp com DDD.', form.whats);
+    if (!v.membro) return fail('Marque se você é membro ou convidado.');
+    btn.disabled = true; btn.textContent = 'Enviando...';
+    fetch(SHEET_ENDPOINT, { method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(v) })
+      .then(function(){
+        var first = v.nome.split(' ')[0];
+        document.getElementById('doneTitle').textContent = 'Inscrição registrada, ' + first + '!';
+        document.getElementById('waBtn').href = wa('Olá, Willian! Sou ' + v.nome + ' e fiz minha inscrição no Encontro do PH (Culto de Gratidão, 05/12). Segue o comprovante do PIX de R$ 25.');
+        document.getElementById('formCard').hidden = true;
+        document.getElementById('doneCard').hidden = false;
+        window.scrollTo({ top: document.getElementById('doneCard').offsetTop - 16, behavior: 'smooth' });
+      })
+      .catch(function(){ fail('Não foi possível enviar. Verifique a internet e tente de novo.'); })
+      .then(function(){ btn.disabled = false; btn.textContent = 'Fazer inscrição'; });
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var b = this, key = document.getElementById('pixKey').textContent;
+    var ok = function(){ b.textContent = 'Copiado!'; setTimeout(function(){ b.textContent = 'Copiar'; }, 2000); };
+    if (navigator.clipboard) navigator.clipboard.writeText(key).then(ok, function(){ prompt('Copie a chave PIX:', key); });
+    else { var t = document.createElement('textarea'); t.value = key; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); ok(); } catch(x) {} document.body.removeChild(t); }
+  });
+
+  document.getElementById('againBtn').addEventListener('click', function(){
+    form.reset(); convWrap.hidden = true;
+    document.getElementById('doneCard').hidden = true;
+    document.getElementById('formCard').hidden = false;
+    form.nome.focus();
+  });
+})();
+</script>
+</body>
+</html>
