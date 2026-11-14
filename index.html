@@ -3,221 +3,522 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Encontro do PH · Promessa Vila Camargo</title>
-<meta name="description" content="Inscrição para o Encontro do PH: Culto de Gratidão do Ministério de Homens, sábado 05/12 às 19h, na Promessa Vila Camargo. Inscrição R$ 25.">
-<meta property="og:title" content="Encontro do PH · Culto de Gratidão · Inscrição">
-<meta property="og:description" content="Sábado, 05/12, às 19h. Inscrição R$ 25. Inscrições até 03/12.">
-<meta property="og:image" content="https://promessavilacamargo.github.io/encontro-ph/og.jpg">
+<title>PH - Papo de Homem · Promessa Vila Camargo</title>
+<meta name="description" content="Inscrição para o PH - Papo de Homem: Culto de Gratidão do Ministério de Homens, sábado 05 de dezembro às 19h, na Promessa Vila Camargo. Inscrição R$ 25,00."><meta property="og:title" content="PH - Papo de Homem · Culto de Gratidão · Inscrição"><meta property="og:description" content="Sábado, 05/12, às 19h. Inscrição R$ 25,00. Inscrições até 03/12."><meta property="og:image" content="https://promessavilacamargo.github.io/ph-papo-de-homem/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     color-scheme: light dark;
-    --bg:#f5f3ee; --surface:#ffffff; --ink:#14213d; --muted:#5f6b85; --line:#e4dccb;
-    --accent:#e0a02c; --accent-deep:#9a6a12; --navy-1:#1e3a5c; --navy-2:#122238;
-    --shadow:0 20px 40px -24px rgba(20,33,61,0.35); --ok:#1f8a4c;
+    --bg:#f5f3ee;
+    --surface:#ffffff;
+    --surface-2:#fbf3e2;
+    --ink:#14213d;
+    --muted:#5f6b85;
+    --line:#e4dccb;
+    --accent:#e0a12f;
+    --accent-deep:#9a6a12;
+    --accent-ink:#14213d;
+    --navy-1:#1c2c4e;
+    --navy-2:#111b33;
+    --shadow: 0 20px 40px -24px rgba(20,33,61,0.35);
   }
   @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){ --bg:#0e1629; --surface:#16213b; --ink:#f1ede4; --muted:#a9b3c9; --line:#2c3b5e;
-      --accent:#e8b04a; --accent-deep:#e8b04a; --shadow:0 20px 40px -20px rgba(0,0,0,0.55); --ok:#43c27a; }
+    :root{
+      --bg:#0e1629;
+      --surface:#16213b;
+      --surface-2:#1c2a47;
+      --ink:#f1ede4;
+      --muted:#a9b3c9;
+      --line:#2c3b5e;
+      --accent:#e8b04a;
+      --accent-deep:#e8b04a;
+      --accent-ink:#111b33;
+      --navy-1:#1c2c4e;
+      --navy-2:#0a1224;
+      --shadow: 0 20px 40px -20px rgba(0,0,0,0.55);
+    }
   }
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  body{background:var(--bg);color:var(--ink);font-family:"Montserrat",system-ui,sans-serif;padding:24px 16px 40px;font-size:17px}
-  .page{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
 
-  .header{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);color:#f1ede4;text-align:center;
-    background:radial-gradient(ellipse at 50% 20%,#1e3a5c 0%,#122238 65%,#0b1626 100%);padding:22px 22px 26px}
-  .logo{display:inline-block;background:rgba(18,34,56,.85);border:1px solid rgba(224,160,44,.55);border-radius:999px;padding:8px 20px}
-  .logo img{height:38px;display:block}
-  .crest{width:190px;height:190px;border-radius:50%;margin:20px auto 0;background:url(ph.jpg) center/112% no-repeat #000;
-    border:4px solid #e0a02c;box-shadow:0 0 0 9px rgba(224,160,44,.16),0 18px 40px rgba(0,0,0,.45)}
-  .eyebrow{font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;color:#f0bc55;font-weight:700;margin-top:22px}
-  h1{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:clamp(2.1rem,9.5vw,2.9rem);margin:6px 0 4px;line-height:1.05;color:#fff}
-  h1 i{color:#e8b04a;font-weight:700}
-  .tag{font-size:.95rem;color:#cbd6e4;margin-bottom:16px}
-  .when{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-  .pill{border:1.5px solid #e0a02c;border-radius:14px;padding:8px 14px;font-weight:700;font-size:1rem}
-  .pill.hl{background:#e0a02c;color:#122238}
-  .where{margin-top:14px;font-size:.9rem;color:#cbd6e4;line-height:1.5}
-  .deadline{margin-top:12px;font-size:.85rem;color:#f0bc55;font-weight:600}
+  *{box-sizing:border-box;}
+  html, body{ margin:0; padding:0; }
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Poppins", system-ui, sans-serif;
+    padding-inline:16px;
+    padding-block:32px;
+  }
+  img{ max-width:100%; }
+  .page{ max-width:620px; margin:0 auto; display:flex; flex-direction:column; gap:18px; }
 
-  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}
-  .card h2{font-family:"Playfair Display",Georgia,serif;font-size:1.5rem;margin:0 0 6px}
-  .card .lead{color:var(--muted);font-size:.93rem;margin:0 0 18px;line-height:1.55}
-  .field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
-  label,.qlabel{font-weight:600;font-size:.98rem}
-  input[type=text],input[type=tel]{font-family:inherit;font-size:1.1rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;width:100%}
-  input:focus{outline:2px solid var(--accent);outline-offset:1px}
-  .opts{display:flex;gap:10px;flex-wrap:wrap}
-  .opt{flex:1 1 140px;position:relative}
-  .opt input{position:absolute;opacity:0;inset:0}
-  .opt span{display:block;text-align:center;border:1.5px solid var(--line);border-radius:12px;padding:13px 10px;font-weight:600;background:var(--bg);cursor:pointer}
-  .opt input:checked + span{border-color:var(--accent);background:rgba(224,160,44,.16)}
-  .opt input:focus-visible + span{outline:2px solid var(--accent);outline-offset:1px}
-  .hint{font-size:.82rem;color:var(--muted)}
-  .btn{display:block;width:100%;text-align:center;text-decoration:none;background:var(--accent);color:#111b33;font-family:inherit;font-weight:700;font-size:1.1rem;border:none;border-radius:999px;padding:16px 20px;cursor:pointer}
-  .btn:disabled{opacity:.6}
-  .btn.wa{background:#1fa855;color:#fff;margin-top:10px}
-  .err{color:#c0392b;font-size:.9rem;margin-top:10px;text-align:center}
+  /* ---------- Header ---------- */
+  .header{
+    background:linear-gradient(160deg, var(--navy-1), var(--navy-2));
+    color:#f1ede4;
+    border-radius:20px;
+    padding:28px 24px 26px;
+    text-align:center;
+    box-shadow:var(--shadow);
+  }
+  .header .logo-pill{
+    display:inline-block;
+    background:#111b33;
+    border:1px solid rgba(224,160,44,.55);
+    border-radius:999px;
+    padding:8px 20px;
+    margin-bottom:16px;
+  }
+  .header .logo-pill img{ width:min(200px, 60vw); height:auto; display:block; }
+  .header .eyebrow{
+    font-size:0.78rem;
+    letter-spacing:0.3em;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:700;
+  }
+  .header h1{
+    font-family:"Playfair Display", Georgia, serif;
+    font-weight:800;
+    font-size:clamp(2.8rem, 13vw, 4rem);
+    margin:2px 0 6px;
+    line-height:1;
+    color:#e8b04a;
+  }
+  .header .tagline{ font-size:1rem; line-height:1.5; margin:0; }
+  .header .tagline strong{ font-weight:700; }
+  .crest{width:170px;height:170px;border-radius:50%;margin:4px auto 16px;background:url(ph.jpg) center/112% no-repeat #000;
+    border:4px solid #e0a02c;box-shadow:0 0 0 8px rgba(224,160,44,.16),0 16px 36px rgba(0,0,0,.45)}
+  .women-badge{
+    display:inline-block;
+    margin-top:16px;
+    background:var(--accent);
+    color:#111b33;
+    font-weight:700;
+    font-size:0.9rem;
+    border-radius:999px;
+    padding:8px 16px;
+  }
 
-  .done{text-align:center}
-  .done .check{width:58px;height:58px;border-radius:50%;background:var(--ok);color:#fff;font-size:2rem;line-height:58px;margin:0 auto 8px}
-  .steps{text-align:left;margin:18px 0 6px;padding:0;list-style:none;counter-reset:s}
-  .steps li{counter-increment:s;position:relative;padding:0 0 16px 44px;line-height:1.5;color:var(--ink)}
-  .steps li:before{content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:#122238;color:#e8b04a;font-weight:800;text-align:center;line-height:30px;font-size:.95rem}
-  .pix{margin-top:10px;background:var(--bg);border:1.5px dashed var(--accent);border-radius:14px;padding:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-  .pix .k{flex:1 1 auto;min-width:0;font-weight:700;font-size:1.05rem;word-break:break-all}
-  .pix .l{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
-  .copy{background:#122238;color:#e8b04a;border:none;border-radius:999px;padding:10px 16px;font-family:inherit;font-weight:700;font-size:.92rem;cursor:pointer}
-  .value{font-size:1.6rem;font-weight:800;color:var(--accent-deep)}
-  .link-btn{background:none;border:none;color:var(--accent-deep);font-family:inherit;font-weight:600;font-size:.98rem;text-decoration:underline;cursor:pointer;padding:10px}
-  .closed{text-align:center}
-  [hidden]{display:none !important}
+  /* ---------- Info card ---------- */
+  .ticket{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:22px;
+    box-shadow:var(--shadow);
+  }
+  .ticket-row{ display:flex; flex-wrap:wrap; gap:18px; }
+  .ticket-item{ flex:1 1 140px; min-width:0; }
+  .label{
+    font-size:0.7rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--accent-deep);
+    font-weight:700;
+    margin-bottom:4px;
+  }
+  .ticket-item .value{ font-weight:700; font-size:1.1rem; line-height:1.3; }
+  .ticket-item .sub{ font-size:0.88rem; color:var(--muted); }
+  .menu{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-top:18px;
+  }
+  .menu > div{
+    background:var(--surface-2);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:12px 14px;
+    font-size:0.92rem;
+    line-height:1.45;
+  }
+  .ticket-note{
+    margin-top:16px;
+    padding-top:14px;
+    border-top:2px dashed var(--line);
+    font-size:0.92rem;
+    line-height:1.5;
+  }
+  .ticket-note strong{ color:var(--accent-deep); }
+
+  /* ---------- Payment card ---------- */
+  .payment{
+    background:var(--surface-2);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:20px 22px;
+  }
+  .payment h2, .confirm h2{
+    font-family:"Playfair Display", Georgia, serif;
+    font-weight:700;
+    font-size:1.4rem;
+    margin:0 0 12px;
+  }
+  .pix-row{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:10px 12px;
+    flex-wrap:wrap;
+  }
+  .pix-key{ font-weight:600; font-size:1rem; word-break:break-all; flex:1 1 auto; }
+  .copy-btn{
+    border:1px solid var(--accent-deep);
+    background:transparent;
+    color:var(--accent-deep);
+    font-family:inherit;
+    font-weight:600;
+    font-size:0.82rem;
+    padding:7px 12px;
+    border-radius:999px;
+    cursor:pointer;
+    white-space:nowrap;
+  }
+  .copy-btn:active{ transform:scale(0.97); }
+  .payment p{ margin:12px 0 0; font-size:0.92rem; color:var(--muted); line-height:1.5; }
+  .attn-callout{
+    margin-top:14px;
+    background:var(--navy-1);
+    color:#f1ede4;
+    border-radius:14px;
+    padding:14px 16px;
+    text-align:center;
+    font-size:0.95rem;
+    line-height:1.5;
+  }
+  .attn-link{ color:#e8b04a; font-weight:700; font-size:1.15rem; letter-spacing:0.02em; }
+
+  /* ---------- Form ---------- */
+  form{ display:flex; flex-direction:column; gap:22px; }
+  fieldset{
+    margin:0;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:20px 22px 22px;
+    box-shadow:var(--shadow);
+  }
+  legend{
+    float:left;
+    width:100%;
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--accent-deep);
+    font-weight:700;
+    border-bottom:1px solid var(--line);
+    padding:0 0 10px;
+    margin-bottom:14px;
+  }
+  .field{ clear:both; display:flex; flex-direction:column; gap:6px; margin-bottom:16px; }
+  .field:last-child{ margin-bottom:0; }
+  .field label{ font-size:0.9rem; font-weight:600; }
+  .hint{ font-size:0.8rem; color:var(--muted); font-weight:400; }
+  input{
+    font-family:inherit;
+    font-size:1rem;
+    color:var(--ink);
+    background:var(--bg);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:11px 12px;
+    width:100%;
+  }
+  input:focus{ outline:2px solid var(--accent); outline-offset:1px; }
+
+  .submit-row{ display:flex; flex-direction:column; gap:10px; align-items:center; text-align:center; }
+  .btn-primary{
+    width:100%;
+    background:var(--accent);
+    color:#111b33;
+    font-family:inherit;
+    font-weight:700;
+    font-size:1.05rem;
+    border:none;
+    border-radius:999px;
+    padding:15px 20px;
+    cursor:pointer;
+  }
+  .btn-primary:active{ transform:scale(0.99); }
+  .fine{ font-size:0.82rem; color:var(--muted); }
+
+  /* ---------- Confirmation ---------- */
+  .confirm{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:28px 24px;
+    text-align:center;
+    box-shadow:var(--shadow);
+  }
+  .confirm .emoji{ font-size:2.6rem; margin-bottom:8px; }
+  .confirm p{ color:var(--muted); font-size:0.95rem; line-height:1.55; margin:0 0 20px; }
+  .wa-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    background:#25D366;
+    color:#0b3b23;
+    font-weight:700;
+    font-size:1rem;
+    text-decoration:none;
+    border-radius:999px;
+    padding:15px 20px;
+  }
+  .secondary-row{ display:flex; gap:10px; justify-content:center; margin-top:14px; flex-wrap:wrap; }
+  .link-btn{
+    background:none;
+    border:none;
+    color:var(--accent-deep);
+    font-family:inherit;
+    font-weight:600;
+    font-size:0.88rem;
+    cursor:pointer;
+    text-decoration:underline;
+    padding:6px;
+  }
+
+  [hidden]{ display:none !important; }
+
+  .toast{
+    position:fixed;
+    left:50%;
+    bottom:24px;
+    transform:translateX(-50%);
+    background:var(--ink);
+    color:var(--bg);
+    padding:10px 18px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity 0.25s ease;
+    z-index:10;
+  }
+  .toast.show{ opacity:1; }
 </style>
 </head>
 <body>
 <div class="page">
 
   <header class="header">
-    <div class="logo"><img src="logo.png" alt="Promessa Vila Camargo"></div>
+    <div class="logo-pill"><img src="logo.png" alt="Promessa Vila Camargo"></div>
     <div class="crest" role="img" aria-label="Brasão do Ministério de Homens: Guerreiros, Integridade, Fidelidade, Lealdade"></div>
-    <div class="eyebrow">Encontro do PH · Ministério de Homens</div>
-    <h1>Culto de <i>Gratidão</i></h1>
-    <div class="tag">Gratidão a Deus pelo ano de 2026</div>
-    <div class="when"><span class="pill">Sábado · 05/12</span><span class="pill hl">Às 19h</span><span class="pill">R$ 25</span></div>
-    <div class="where">Chegue às 18h30 pra um bate-papo.<br>📍 Promessa Vila Camargo · Av. Florianópolis, 829 – Cajuru</div>
-    <div class="deadline">Inscrições até 03/12</div>
+    <div class="eyebrow">PH · Papo de Homem</div>
+    <h1>Culto de Gratidão</h1>
+    <p class="tagline">Gratidão a Deus pelo ano de 2026<br>com o <strong>Ministério de Homens de Vila Camargo</strong> 🙏</p>
+    <div class="women-badge">Venha e traga um amigo! ⚔️</div>
   </header>
 
-  <section class="card" id="formCard">
-    <h2>Faça sua inscrição</h2>
-    <p class="lead">Preencha seus dados. No final aparece a chave PIX e um botão pra mandar o comprovante direto pro Willian no WhatsApp. Vai levar um amigo? Ele faz a inscrição dele também.</p>
-    <form id="regForm" novalidate>
+  <section class="ticket" aria-label="Informações do evento">
+    <div class="ticket-row">
+      <div class="ticket-item">
+        <div class="label">Quando</div>
+        <div class="value">Sábado, 05 de dezembro</div>
+        <div class="sub">às 19h · chegue às 18h30 pra um bate-papo</div>
+      </div>
+      <div class="ticket-item">
+        <div class="label">Onde</div>
+        <div class="value">Promessa Vila Camargo</div>
+        <div class="sub">Av. Florianópolis, 829 — Cajuru</div>
+      </div>
+      <div class="ticket-item">
+        <div class="label">Inscrição</div>
+        <div class="value">R$ 25,00</div>
+        <div class="sub">inscrições até 03/12</div>
+      </div>
+    </div>
+    <div class="ticket-note">Pastor Luciano e o Ministério de Homens aguardam você. <strong>Você é o nosso convidado!</strong></div>
+  </section>
+
+  <section class="payment">
+    <h2>Como pagar</h2>
+    <div class="pix-row">
+      <span class="pix-key" id="pixKey">iapvc55@gmail.com</span>
+      <button type="button" class="copy-btn" id="copyPixBtn">Copiar chave</button>
+    </div>
+    <p>Chave Pix (e-mail) no valor de <strong>R$ 25,00</strong>. Depois de pagar, guarde o comprovante.</p>
+    <div class="attn-callout">📌 Envie o comprovante e sua inscrição para o <strong>Willian Freire</strong> no WhatsApp:<br><a class="attn-link" href="https://wa.me/5541996711250" target="_blank" rel="noopener">41 99671-1250</a></div>
+  </section>
+
+  <form id="regForm" novalidate>
+    <fieldset>
+      <legend>Seus dados</legend>
       <div class="field">
-        <label for="nome">Nome completo</label>
+        <label for="nome">Nome completo *</label>
         <input type="text" id="nome" name="nome" autocomplete="name" required>
       </div>
       <div class="field">
-        <label for="whats">WhatsApp</label>
-        <input type="tel" id="whats" name="whats" autocomplete="tel" inputmode="tel" placeholder="(41) 99999-9999" required>
+        <label for="telefone">WhatsApp *</label>
+        <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(41) 9xxxx-xxxx" required>
       </div>
       <div class="field">
-        <span class="qlabel" id="membroQ">Você é membro da Promessa Vila Camargo?</span>
-        <div class="opts" role="radiogroup" aria-labelledby="membroQ">
-          <label class="opt"><input type="radio" name="membro" value="Sim" required><span>Sim, sou membro</span></label>
-          <label class="opt"><input type="radio" name="membro" value="Não"><span>Não, sou convidado</span></label>
-        </div>
+        <label for="igreja">Igreja ou congregação que frequenta</label>
+        <input type="text" id="igreja" name="igreja">
       </div>
-      <div class="field" id="convWrap" hidden>
-        <label for="conv">Quem te convidou?</label>
-        <input type="text" id="conv" name="conv" placeholder="Nome de quem te convidou">
-        <span class="hint">Se veio por conta própria, pode deixar em branco.</span>
+      <div class="field">
+        <label for="convidou">Quem te convidou? <span class="hint">(caso não seja da nossa igreja)</span></label>
+        <input type="text" id="convidou" name="convidou">
       </div>
-      <button type="submit" class="btn" id="sendBtn">Fazer inscrição</button>
-      <div class="err" id="err" hidden></div>
-    </form>
-  </section>
+    </fieldset>
 
-  <section class="card done" id="doneCard" hidden>
-    <div class="check">✓</div>
-    <h2 id="doneTitle">Inscrição registrada!</h2>
-    <p class="lead" style="margin:0">Falta só o pagamento pra garantir sua vaga:</p>
-    <ol class="steps">
-      <li>Pague <span class="value">R$ 25,00</span> por PIX para a igreja:
-        <div class="pix"><div class="k"><span class="l">Chave PIX (e-mail)</span><span id="pixKey">iapvc55@gmail.com</span></div>
-          <button type="button" class="copy" id="copyBtn">Copiar</button></div>
-      </li>
-      <li>Mande o comprovante pro <strong>Willian Freire</strong>, responsável pelas inscrições:
-        <a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener">Enviar comprovante no WhatsApp</a>
-      </li>
-    </ol>
-    <p class="lead" style="margin:4px 0 0">Esperamos você no <strong>sábado, 05/12, às 19h</strong>!</p>
-    <button type="button" class="link-btn" id="againBtn">Inscrever outra pessoa</button>
-  </section>
+    <fieldset>
+      <legend>Confirmação do pagamento</legend>
+      <div class="field">
+        <label for="titular">Nome do titular da conta usada no Pix</label>
+        <span class="hint">Se o pagamento for feito pela conta da esposa, pai ou outra pessoa, isso ajuda o Willian a encontrar o seu Pix.</span>
+        <input type="text" id="titular" name="titular">
+      </div>
+    </fieldset>
 
-  <section class="card closed" id="closedCard" hidden>
+    <div class="submit-row">
+      <button type="submit" class="btn-primary">Continuar e enviar no WhatsApp</button>
+      <div class="fine">Sua vaga está a um passo! ⚔️</div>
+    </div>
+  </form>
+
+  <section class="confirm" id="closedSection" hidden>
+    <div class="emoji">🙏</div>
     <h2>Inscrições encerradas</h2>
-    <p class="lead" style="margin:0">As inscrições para o Encontro do PH foram até 03/12. Dúvidas? Fale com o Willian Freire no WhatsApp.</p>
-    <a class="btn wa" id="waClosed" href="#" target="_blank" rel="noopener">Falar com o Willian</a>
+    <p>As inscrições para o PH - Papo de Homem foram até 03/12. Dúvidas? Fale com o <strong>Willian Freire</strong> no WhatsApp.</p>
+    <a class="wa-btn" href="https://wa.me/5541996711250" target="_blank" rel="noopener">Falar com o Willian</a>
+  </section>
+
+  <section class="confirm" id="confirmSection" hidden>
+    <div class="emoji">⚔️</div>
+    <h2 id="confirmName">Inscrição pronta!</h2>
+    <p>Toque no botão abaixo para enviar seus dados no WhatsApp do <strong>Willian</strong>. Depois, envie também o comprovante do Pix na mesma conversa para confirmar sua vaga.</p>
+    <a class="wa-btn" id="waSendBtn" href="#" target="_blank" rel="noopener">Enviar inscrição no WhatsApp</a>
+    <div class="secondary-row">
+      <button type="button" class="link-btn" id="copyTextBtn">Copiar texto da inscrição</button>
+      <button type="button" class="link-btn" id="editBtn">Editar respostas</button>
+    </div>
   </section>
 
 </div>
+
+<div class="toast" id="toast"></div>
+
 <script>
 (function(){
-  // URL /exec do Apps Script da planilha "INSCRIÇÃO ENCONTRO DO PH" (colar depois de implantar)
-  var SHEET_ENDPOINT = 'COLAR_URL_EXEC_AQUI';
-  var WILLIAN = '5541996711250';                  // WhatsApp do Willian Freire (55 + DDD + número)
-  var PRAZO = new Date('2026-12-04T00:00:00-03:00'); // aceita até 03/12 23:59 (horário de Brasília)
+  var form = document.getElementById('regForm');
+  var confirmSection = document.getElementById('confirmSection');
+  var toast = document.getElementById('toast');
+  var KELI_NUMBER = '5541996711250'; // Willian Freire
+  // URL /exec do Apps Script da planilha "INSCRIÇÃO PH - PAPO DE HOMEM"
+  var SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz9Rm_6HaOkbNi8F0QuPFm2qqfHp-tmyTssJ2hT7Cj8u6EpOD0ldb3ydNnUU0bacr6a/exec';
 
-  var wa = function(msg){ return 'https://wa.me/' + WILLIAN + '?text=' + encodeURIComponent(msg); };
-  document.getElementById('waClosed').href = wa('Olá, Willian! Tenho uma dúvida sobre o Encontro do PH (05/12).');
-  if (new Date() >= PRAZO) {
-    document.getElementById('formCard').hidden = true;
-    document.getElementById('closedCard').hidden = false;
+  if (new Date() >= new Date('2026-12-04T00:00:00-03:00')) {   // inscrições até 03/12 23:59
+    form.hidden = true;
+    document.querySelector('.payment').hidden = true;
+    document.getElementById('closedSection').hidden = false;
     return;
   }
 
-  var form = document.getElementById('regForm');
-  var btn = document.getElementById('sendBtn');
-  var err = document.getElementById('err');
-  var convWrap = document.getElementById('convWrap');
+  var DRAFT_KEY = 'ph-papo-de-homem-draft-v1';
+  var fields = ['nome','telefone','igreja','convidou','titular'];
 
-  form.addEventListener('change', function(e){
-    if (e.target.name === 'membro') convWrap.hidden = e.target.value !== 'Não';
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  function saveDraft(){
+    try{
+      var data = {};
+      fields.forEach(function(id){ data[id] = document.getElementById(id).value; });
+      localStorage.setItem(DRAFT_KEY, JSON.stringify(data));
+    }catch(e){}
+  }
+
+  function loadDraft(){
+    try{
+      var raw = localStorage.getItem(DRAFT_KEY);
+      if(!raw) return;
+      var data = JSON.parse(raw);
+      fields.forEach(function(id){ if(data[id]) document.getElementById(id).value = data[id]; });
+    }catch(e){}
+  }
+
+  loadDraft();
+  fields.forEach(function(id){ document.getElementById(id).addEventListener('input', saveDraft); });
+
+  document.getElementById('copyPixBtn').addEventListener('click', function(){
+    var key = document.getElementById('pixKey').textContent.trim();
+    try{
+      navigator.clipboard.writeText(key).then(function(){
+        showToast('Chave Pix copiada!');
+      }).catch(function(){ showToast('Toque e segure para copiar a chave.'); });
+    }catch(e){ showToast('Toque e segure para copiar a chave.'); }
   });
 
-  // mascara simples (41) 99999-9999
-  form.whats.addEventListener('input', function(){
-    var d = this.value.replace(/\D/g,'').slice(0,11), o = d;
-    if (d.length > 2) o = '(' + d.slice(0,2) + ') ' + d.slice(2);
-    if (d.length > 7) o = '(' + d.slice(0,2) + ') ' + d.slice(2, d.length-4) + '-' + d.slice(-4);
-    this.value = o;
-  });
-
-  function fail(msg, el){ err.textContent = msg; err.hidden = false; if (el) el.focus(); }
+  function buildMessage(v){
+    return [
+      'Olá Willian! Aqui está minha inscrição para o *PH - Papo de Homem* (Culto de Gratidão, 05/12) ⚔️',
+      '',
+      '*Nome completo:* ' + v.nome,
+      '*WhatsApp:* ' + v.telefone,
+      '*Igreja/congregação:* ' + (v.igreja || '—'),
+      '*Quem me convidou:* ' + (v.convidou || '—'),
+      '*Titular da conta Pix usada no pagamento:* ' + (v.titular || '—'),
+      '',
+      'Já vou enviar o comprovante do Pix (R$ 25,00) aqui em seguida. 🙏'
+    ].join('\n');
+  }
 
   form.addEventListener('submit', function(e){
     e.preventDefault();
-    err.hidden = true;
-    var membro = form.querySelector('input[name=membro]:checked');
-    var v = {
-      nome: form.nome.value.trim(),
-      whats: form.whats.value.trim(),
-      membro: membro ? membro.value : '',
-      conv: (membro && membro.value === 'Não') ? form.conv.value.trim() : ''
+    if(!form.checkValidity()){
+      form.reportValidity();
+      return;
+    }
+    var v = {};
+    fields.forEach(function(id){ v[id] = document.getElementById(id).value.trim(); });
+
+    var message = buildMessage(v);
+    var waLink = 'https://wa.me/' + KELI_NUMBER + '?text=' + encodeURIComponent(message);
+
+    if(SHEET_ENDPOINT){
+      try{
+        fetch(SHEET_ENDPOINT, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(v)
+        });
+      }catch(e){}
+    }
+
+    document.getElementById('waSendBtn').setAttribute('href', waLink);
+    document.getElementById('confirmName').textContent = 'Tudo pronto, ' + (v.nome.split(' ')[0] || '') + '!';
+    document.getElementById('copyTextBtn').onclick = function(){
+      try{
+        navigator.clipboard.writeText(message).then(function(){
+          showToast('Texto copiado!');
+        }).catch(function(){ showToast('Não foi possível copiar automaticamente.'); });
+      }catch(e){ showToast('Não foi possível copiar automaticamente.'); }
     };
-    if (v.nome.split(/\s+/).length < 2) return fail('Escreva seu nome completo (nome e sobrenome).', form.nome);
-    if (v.whats.replace(/\D/g,'').length < 10) return fail('Confira o WhatsApp com DDD.', form.whats);
-    if (!v.membro) return fail('Marque se você é membro ou convidado.');
-    btn.disabled = true; btn.textContent = 'Enviando...';
-    fetch(SHEET_ENDPOINT, { method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(v) })
-      .then(function(){
-        var first = v.nome.split(' ')[0];
-        document.getElementById('doneTitle').textContent = 'Inscrição registrada, ' + first + '!';
-        document.getElementById('waBtn').href = wa('Olá, Willian! Sou ' + v.nome + ' e fiz minha inscrição no Encontro do PH (Culto de Gratidão, 05/12). Segue o comprovante do PIX de R$ 25.');
-        document.getElementById('formCard').hidden = true;
-        document.getElementById('doneCard').hidden = false;
-        window.scrollTo({ top: document.getElementById('doneCard').offsetTop - 16, behavior: 'smooth' });
-      })
-      .catch(function(){ fail('Não foi possível enviar. Verifique a internet e tente de novo.'); })
-      .then(function(){ btn.disabled = false; btn.textContent = 'Fazer inscrição'; });
+
+    form.hidden = true;
+    confirmSection.hidden = false;
+    confirmSection.scrollIntoView({behavior:'smooth', block:'start'});
+
+    try{ localStorage.removeItem(DRAFT_KEY); }catch(e){}
   });
 
-  document.getElementById('copyBtn').addEventListener('click', function(){
-    var b = this, key = document.getElementById('pixKey').textContent;
-    var ok = function(){ b.textContent = 'Copiado!'; setTimeout(function(){ b.textContent = 'Copiar'; }, 2000); };
-    if (navigator.clipboard) navigator.clipboard.writeText(key).then(ok, function(){ prompt('Copie a chave PIX:', key); });
-    else { var t = document.createElement('textarea'); t.value = key; document.body.appendChild(t); t.select();
-      try { document.execCommand('copy'); ok(); } catch(x) {} document.body.removeChild(t); }
-  });
-
-  document.getElementById('againBtn').addEventListener('click', function(){
-    form.reset(); convWrap.hidden = true;
-    document.getElementById('doneCard').hidden = true;
-    document.getElementById('formCard').hidden = false;
-    form.nome.focus();
+  document.getElementById('editBtn').addEventListener('click', function(){
+    confirmSection.hidden = true;
+    form.hidden = false;
+    form.scrollIntoView({behavior:'smooth', block:'start'});
   });
 })();
 </script>
