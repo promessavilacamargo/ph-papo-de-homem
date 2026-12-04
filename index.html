@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PH - Papo de Homem · Promessa Vila Camargo</title>
-<meta name="description" content="Inscrição para o PH - Papo de Homem: Culto de Gratidão do Ministério de Homens, sábado 05 de dezembro às 19h, na Promessa Vila Camargo. Inscrição R$ 25,00."><meta property="og:title" content="PH - Papo de Homem · Culto de Gratidão · Inscrição"><meta property="og:description" content="Sábado, 05/12, às 19h. Inscrição R$ 25,00. Inscrições até 03/12."><meta property="og:image" content="https://promessavilacamargo.github.io/ph-papo-de-homem/og.jpg">
+<meta name="description" content="Inscrição para o PH - Papo de Homem: Culto de Gratidão do Ministério de Homens, sábado 05 de dezembro às 19h, na Promessa Vila Camargo. Inscrição R$ 25,00."><meta property="og:title" content="PH - Papo de Homem · Culto de Gratidão · Inscrição"><meta property="og:description" content="Sábado, 05/12, às 19h. Inscrições encerradas."><meta property="og:image" content="https://promessavilacamargo.github.io/ph-papo-de-homem/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -285,6 +285,20 @@
     padding:6px;
   }
 
+  .closed-banner{
+    background:#c62828;
+    color:#fff;
+    text-align:center;
+    font-weight:800;
+    font-size:clamp(1.15rem, 5.5vw, 1.5rem);
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    border-radius:14px;
+    padding:16px 18px;
+    box-shadow:0 12px 28px -14px rgba(198,40,40,.7);
+  }
+  .closed-banner small{ display:block; font-size:0.8rem; font-weight:600; letter-spacing:0.04em; text-transform:none; margin-top:4px; opacity:.95; }
+
   [hidden]{ display:none !important; }
 
   .toast{
@@ -308,6 +322,8 @@
 </head>
 <body>
 <div class="page">
+
+  <div class="closed-banner" role="alert">🚫 Inscrições encerradas<small>Obrigado a todos que se inscreveram! Nos vemos sábado, 05/12, às 19h.</small></div>
 
   <header class="header">
     <div class="logo-pill"><img src="logo.png" alt="Promessa Vila Camargo"></div>
@@ -333,194 +349,23 @@
       <div class="ticket-item">
         <div class="label">Inscrição</div>
         <div class="value">R$ 25,00</div>
-        <div class="sub">inscrições até 03/12</div>
+        <div class="sub" style="color:#c62828;font-weight:700">inscrições encerradas</div>
       </div>
     </div>
     <div class="ticket-note">Pastor Luciano e o Ministério de Homens aguardam você. <strong>Você é o nosso convidado!</strong></div>
   </section>
 
-  <section class="payment">
-    <h2>Como pagar</h2>
-    <div class="pix-row">
-      <span class="pix-key" id="pixKey">iapvc55@gmail.com</span>
-      <button type="button" class="copy-btn" id="copyPixBtn">Copiar chave</button>
-    </div>
-    <p>Chave Pix (e-mail) no valor de <strong>R$ 25,00</strong>. Depois de pagar, guarde o comprovante.</p>
-    <div class="attn-callout">📌 Envie o comprovante e sua inscrição para o <strong>Willian Freire</strong> no WhatsApp:<br><a class="attn-link" href="https://wa.me/5541996711250" target="_blank" rel="noopener">41 99671-1250</a></div>
-  </section>
 
-  <form id="regForm" novalidate>
-    <fieldset>
-      <legend>Seus dados</legend>
-      <div class="field">
-        <label for="nome">Nome completo *</label>
-        <input type="text" id="nome" name="nome" autocomplete="name" required>
-      </div>
-      <div class="field">
-        <label for="telefone">WhatsApp *</label>
-        <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(41) 9xxxx-xxxx" required>
-      </div>
-      <div class="field">
-        <label for="igreja">Igreja ou congregação que frequenta</label>
-        <input type="text" id="igreja" name="igreja">
-      </div>
-      <div class="field">
-        <label for="convidou">Quem te convidou? <span class="hint">(caso não seja da nossa igreja)</span></label>
-        <input type="text" id="convidou" name="convidou">
-      </div>
-    </fieldset>
 
-    <fieldset>
-      <legend>Confirmação do pagamento</legend>
-      <div class="field">
-        <label for="titular">Nome do titular da conta usada no Pix</label>
-        <span class="hint">Se o pagamento for feito pela conta da esposa, pai ou outra pessoa, isso ajuda o Willian a encontrar o seu Pix.</span>
-        <input type="text" id="titular" name="titular">
-      </div>
-    </fieldset>
-
-    <div class="submit-row">
-      <button type="submit" class="btn-primary">Continuar e enviar no WhatsApp</button>
-      <div class="fine">Sua vaga está a um passo! ⚔️</div>
-    </div>
-  </form>
-
-  <section class="confirm" id="closedSection" hidden>
+  <section class="confirm" id="closedSection">
     <div class="emoji">🙏</div>
     <h2>Inscrições encerradas</h2>
-    <p>As inscrições para o PH - Papo de Homem foram até 03/12. Dúvidas? Fale com o <strong>Willian Freire</strong> no WhatsApp.</p>
-    <a class="wa-btn" href="https://wa.me/5541996711250" target="_blank" rel="noopener">Falar com o Willian</a>
+    <p>As inscrições para o PH - Papo de Homem foram encerradas. Dúvidas? Fale com o <strong>Willian Freire</strong> no WhatsApp: <strong>(41) 99671-1250</strong></p>
+    <a class="wa-btn" href="https://wa.me/5541996711250" target="_blank" rel="noopener">Falar com o Willian · (41) 99671-1250</a>
   </section>
 
-  <section class="confirm" id="confirmSection" hidden>
-    <div class="emoji">⚔️</div>
-    <h2 id="confirmName">Inscrição pronta!</h2>
-    <p>Toque no botão abaixo para enviar seus dados no WhatsApp do <strong>Willian</strong>. Depois, envie também o comprovante do Pix na mesma conversa para confirmar sua vaga.</p>
-    <a class="wa-btn" id="waSendBtn" href="#" target="_blank" rel="noopener">Enviar inscrição no WhatsApp</a>
-    <div class="secondary-row">
-      <button type="button" class="link-btn" id="copyTextBtn">Copiar texto da inscrição</button>
-      <button type="button" class="link-btn" id="editBtn">Editar respostas</button>
-    </div>
-  </section>
 
 </div>
 
-<div class="toast" id="toast"></div>
-
-<script>
-(function(){
-  var form = document.getElementById('regForm');
-  var confirmSection = document.getElementById('confirmSection');
-  var toast = document.getElementById('toast');
-  var KELI_NUMBER = '5541996711250'; // Willian Freire
-  // URL /exec do Apps Script da planilha "INSCRIÇÃO PH - PAPO DE HOMEM"
-  var SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz9Rm_6HaOkbNi8F0QuPFm2qqfHp-tmyTssJ2hT7Cj8u6EpOD0ldb3ydNnUU0bacr6a/exec';
-
-  if (new Date() >= new Date('2026-12-04T00:00:00-03:00')) {   // inscrições até 03/12 23:59
-    form.hidden = true;
-    document.querySelector('.payment').hidden = true;
-    document.getElementById('closedSection').hidden = false;
-    return;
-  }
-
-  var DRAFT_KEY = 'ph-papo-de-homem-draft-v1';
-  var fields = ['nome','telefone','igreja','convidou','titular'];
-
-  function showToast(msg){
-    toast.textContent = msg;
-    toast.classList.add('show');
-    setTimeout(function(){ toast.classList.remove('show'); }, 2200);
-  }
-
-  function saveDraft(){
-    try{
-      var data = {};
-      fields.forEach(function(id){ data[id] = document.getElementById(id).value; });
-      localStorage.setItem(DRAFT_KEY, JSON.stringify(data));
-    }catch(e){}
-  }
-
-  function loadDraft(){
-    try{
-      var raw = localStorage.getItem(DRAFT_KEY);
-      if(!raw) return;
-      var data = JSON.parse(raw);
-      fields.forEach(function(id){ if(data[id]) document.getElementById(id).value = data[id]; });
-    }catch(e){}
-  }
-
-  loadDraft();
-  fields.forEach(function(id){ document.getElementById(id).addEventListener('input', saveDraft); });
-
-  document.getElementById('copyPixBtn').addEventListener('click', function(){
-    var key = document.getElementById('pixKey').textContent.trim();
-    try{
-      navigator.clipboard.writeText(key).then(function(){
-        showToast('Chave Pix copiada!');
-      }).catch(function(){ showToast('Toque e segure para copiar a chave.'); });
-    }catch(e){ showToast('Toque e segure para copiar a chave.'); }
-  });
-
-  function buildMessage(v){
-    return [
-      'Olá Willian! Aqui está minha inscrição para o *PH - Papo de Homem* (Culto de Gratidão, 05/12) ⚔️',
-      '',
-      '*Nome completo:* ' + v.nome,
-      '*WhatsApp:* ' + v.telefone,
-      '*Igreja/congregação:* ' + (v.igreja || '—'),
-      '*Quem me convidou:* ' + (v.convidou || '—'),
-      '*Titular da conta Pix usada no pagamento:* ' + (v.titular || '—'),
-      '',
-      'Já vou enviar o comprovante do Pix (R$ 25,00) aqui em seguida. 🙏'
-    ].join('\n');
-  }
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    if(!form.checkValidity()){
-      form.reportValidity();
-      return;
-    }
-    var v = {};
-    fields.forEach(function(id){ v[id] = document.getElementById(id).value.trim(); });
-
-    var message = buildMessage(v);
-    var waLink = 'https://wa.me/' + KELI_NUMBER + '?text=' + encodeURIComponent(message);
-
-    if(SHEET_ENDPOINT){
-      try{
-        fetch(SHEET_ENDPOINT, {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-          body: JSON.stringify(v)
-        });
-      }catch(e){}
-    }
-
-    document.getElementById('waSendBtn').setAttribute('href', waLink);
-    document.getElementById('confirmName').textContent = 'Tudo pronto, ' + (v.nome.split(' ')[0] || '') + '!';
-    document.getElementById('copyTextBtn').onclick = function(){
-      try{
-        navigator.clipboard.writeText(message).then(function(){
-          showToast('Texto copiado!');
-        }).catch(function(){ showToast('Não foi possível copiar automaticamente.'); });
-      }catch(e){ showToast('Não foi possível copiar automaticamente.'); }
-    };
-
-    form.hidden = true;
-    confirmSection.hidden = false;
-    confirmSection.scrollIntoView({behavior:'smooth', block:'start'});
-
-    try{ localStorage.removeItem(DRAFT_KEY); }catch(e){}
-  });
-
-  document.getElementById('editBtn').addEventListener('click', function(){
-    confirmSection.hidden = true;
-    form.hidden = false;
-    form.scrollIntoView({behavior:'smooth', block:'start'});
-  });
-})();
-</script>
 </body>
 </html>
